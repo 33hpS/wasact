@@ -1,5 +1,7 @@
 # WASACT
 
+[![CI](https://github.com/33hpS/wasact/actions/workflows/ci.yml/badge.svg)](https://github.com/33hpS/wasact/actions/workflows/ci.yml)
+
 Modern Warehouse / Operations management front‑end: modular React 18 app with code splitting, strict TypeScript domain models, RHF+Zod forms, Tailwind + Radix UI, esbuild production pipeline (hashed assets + auto HTML injection).
 
 ## ✨ Features
